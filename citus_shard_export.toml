@@ -1,0 +1,6 @@
+[source_database]
+host = "192.168.4.113"
+port = 5000
+database = "stampede"
+user = "postgres"
+password = "postgres"
